@@ -6,13 +6,12 @@ slug: 5.10.0
 keywords:
   - file upload
   - step value
-  - privacy
   - fix
 ---
 
 ## New in This Update
 
-This release adds a way to fill upload fields automatically with the new `File::` step value. It also keeps your secrets out of our error logs and fixes a few errors that were reported when nothing was wrong. Your existing automations run as before.
+This release adds a way to fill upload fields automatically with the new `File::` step value. It also fixes a few errors that were reported when nothing was wrong. Your existing automations run as before.
 
 ## Highlights
 
@@ -27,11 +26,7 @@ Value:          File::https://example.com/photo.png
 
 It works with "Choose file" inputs and with drag-and-drop boxes, and you can attach several files at once on fields that accept more than one. Files can be up to 25 MB. See the [File docs](https://getautoclicker.com/docs/5.x/step-value/file/) for details.
 
-### 2) Your Secrets Stay Out of Error Logs
-
-When a step failed, its error message could include values from your automation, such as a bot token. These values are now masked before any log or error report is sent.
-
-### 3) Fewer False Errors
+### 2) Fewer False Errors
 
 - A step waiting for an element now reports "element not found" once per page, not on every try.
 - Cancelled requests and a full disk are no longer reported as crashes.
